@@ -1,0 +1,179 @@
+
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #DCEEFF;
+        font-family: Arial, sans-serif;
+        color: #263D5B;
+    }
+
+    /* Navigation Bar */
+
+    nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 6px solid #AFCBE8;
+     padding: 20px 5%;
+}
+
+    nav h2 {
+        color: #263D5B;
+        font-family: 'Playfair Display', serif;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #263D5B;
+        margin-left: 18px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #7898BD;
+    }
+
+    /* Page Heading */
+
+    .heading {
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .heading h1 {
+        font-family: 'Dancing Script', cursive;
+        font-size: 55px;
+        color: #263D5B;
+        margin-bottom: 5px;
+    }
+
+    .heading p {
+        font-size: 14px;
+    }
+
+    /* Family Introduction */
+
+    .family-intro {
+        width: 80%;
+        margin: 10px auto 40px;
+        background-color: white;
+        padding: 30px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .family-intro img {
+        width: 38%;
+        height: 280px;
+        border-radius: 12px;
+    }
+
+	.intro-text {
+        flex: 1;
+    }
+
+
+    .intro-text h2 {
+        font-family: 'Playfair Display', serif;
+        color: #263D5B;
+        font-size: 25px;
+    }
+
+    .intro-text p {
+        font-size: 14px;
+        line-height: 1.8;
+        text-align: justify;
+    }
+
+    /* Family Gallery */
+
+    .gallery-section {
+        width: 80%;
+        margin: 40px auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-sizing: border-box;
+    }
+
+    .gallery-section h2 {
+        font-family: 'Dancing Script', cursive;
+        font-size: 40px;
+        color: #263D5B;
+        text-align: center;
+    }
+
+    .gallery-section p {
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #7898BD;
+        font-size: 13px;
+    }
+
+    /* Responsive Design */
+
+    @media screen and (max-width: 700px) {
+
+        nav {
+            flex-direction: column;
+            padding: 15px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px;
+            font-size: 11px;
+        }
+
+        .family-intro {
+            flex-direction: column;
+            width: 85%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .family-intro img {
+            width: 100%;
+        }
+
+        .gallery-section {
+            width: 85%;
+            padding: 20px;
+        }
+
+        .gallery {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .heading h1 {
+            font-size: 42px;
+        }
+    }
+
+

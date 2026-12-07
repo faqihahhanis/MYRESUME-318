@@ -1,0 +1,252 @@
+<style>
+
+	/* COINTAINER*/
+.container {
+  min-height: 200vh;
+  overflow: hidden;
+}
+
+	/* BASE STYLE */
+.gift {
+  position: absolute;
+  font-size: 2rem;
+  animation: floatGift 3s ease-in-out infinite;
+}
+
+/* FLOATGIFT */
+@keyframes floatGift {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* GIFT POSITION */
+.gift.one {
+  top: 20%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.gift.two {
+  top: 35%;
+  right: 10%;
+  animation-delay: 2s;
+}
+
+.gift.three {
+  top: 80%;
+  left: 15%;
+  animation-delay: 4s;
+}
+
+.gift.four {
+  top: 75%;
+  left: 80%;
+  animation-delay: 5s;
+}
+
+.gift.five {
+  top: 45%;
+  left: 45%;
+  animation-delay: 3s;
+}
+
+.gift.six {
+  top: 85%;
+  right: 60%;
+  animation-delay: 4s;
+}
+
+.gift.seven {
+  top: 10%;
+  right: 25%;
+  animation-delay: 1s;
+}
+
+.gift.eight {
+  top: 25%;
+  left: 70%;
+  animation-delay: 2.5s;
+}
+
+.gift.nine {
+  top: 60%;
+  left: 20%;
+  animation-delay: 3.5s;
+}
+
+.gift.ten {
+  top: 90%;
+  right: 20%;
+  animation-delay: 4.5s;
+}
+
+
+	@keyframes floatGift {
+    	0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    	}
+
+    	50% {
+        transform: translateY(-25px) rotate(8deg);
+   	 }
+	}
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #DCEEFF;
+        font-family: Arial, sans-serif;
+        color: #263D5B;
+        padding: 25px;
+    }
+
+    nav  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 6px solid #AFCBE8;
+     padding: 20px 5%;
+}
+
+
+    nav h2 {
+        font-family: 'Playfair Display', serif;
+    }
+
+    nav a {
+        color: #263D5B;
+        text-decoration: none;
+        font-weight: bold;
+        margin-left: 15px;
+        font-size: 13px;
+    }
+
+    nav a:hover {
+        color: #7898BD;
+    }
+
+    .page-title {
+        text-align: center;
+        margin: 55px 0 40px;
+    }
+
+    .page-title h1 {
+        font-family: 'Dancing Script', cursive;
+        font-size: 60px;
+        color: #263D5B;
+    }
+
+    .page-title p {
+        color: #7898BD;
+        margin-top: 10px;
+        letter-spacing: 2px;
+        font-size: 13px;
+    }
+
+    .education-card {
+        background-color: white;
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 30px;
+        border-radius: 20px;
+        border: 2px solid #AFCBE8;
+    }
+
+    .education-card h2 {
+        font-family: 'Playfair Display', serif;
+        color: #263D5B;
+        margin-bottom: 10px;
+    }
+
+    .year {
+        color: #7898BD;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .school-name {
+        font-weight: bold;
+        margin-bottom: 12px;
+    }
+
+    .description {
+        line-height: 1.8;
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    .main-photo {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 15px;
+        margin-top: 10px;
+    }
+
+    .photo-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .photo-gallery img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    .photo-gallery img:hover {
+        opacity: 0.85;
+    }
+
+    .caption {
+        text-align: center;
+        font-size: 12px;
+        color: #7898BD;
+        margin-top: 8px;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 50px;
+        padding: 20px;
+        color: #7898BD;
+        font-size: 12px;
+    }
+
+    @media screen and (max-width: 768px) {
+
+        nav {
+            flex-direction: column;
+        }
+
+        nav a {
+            margin: 5px;
+        }
+
+        .page-title h1 {
+            font-size: 45px;
+        }
+
+        .photo-gallery {
+            grid-template-columns: 1fr;
+        }
+
+        .education-card {
+            padding: 20px;
+        }
+    }
+
+</style>
